@@ -9,7 +9,7 @@ TFTPBOOT ?= /tftpboot
 # O/S dist version (required for build/install targets)
 ifeq (,$(filter clean distclean help,$(MAKECMDGOALS)))
 ifndef DISTRO
-$(error DISTRO is not set. Usage: make DISTRO=ubuntu-24.04)
+$(error DISTRO is not set. Usage: make DISTRO=ubuntu-26.04)
 endif
 endif
 INITRAMFS := build/$(DISTRO).initrd
@@ -215,6 +215,6 @@ help:
 	@echo "  help     - Show this help"
 	@echo ""
 	@echo "Variables:"
-	@echo "  DISTRO   - Distribution version (required, e.g. ubuntu-24.04)"
+	@echo "  DISTRO   - Distribution version (required, e.g. ubuntu-26.04)"
 	@echo "  BUSYBOX_URL - URL to download BusyBox (default: $(BUSYBOX_URL))"
 	@echo "  TFTPBOOT    - Path to tftpboot directory (default: $(TFTPBOOT))"
