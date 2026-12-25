@@ -35,7 +35,7 @@ chosen carefully because flashing overwrites the target device.
 Variables can be overridden when running make:
 
 - `DISTRO`: A label for the image being built (**required**, e.g.
-  `ubuntu-24.04`). It sets the output filename
+  `ubuntu-26.04`). It sets the output filename
   (`build/$(DISTRO).initrd`) and TFTP subdirectory; it does not select or
   build a distribution image.
 - `BUSYBOX_URL`: URL to download BusyBox binary
@@ -118,16 +118,16 @@ Variables can be overridden when running make:
 1. **Build images:**
 
    ```bash
-   make DISTRO=ubuntu-24.04
+   make DISTRO=ubuntu-26.04
    ```
 
    _Copies the running host kernel and builds the initramfs
-   (`build/ubuntu-24.04.initrd`)._
+   (`build/ubuntu-26.04.initrd`)._
 
 2. **Deploy to PXE/TFTP directory:**
 
    ```bash
-   make install DISTRO=ubuntu-24.04
+   make install DISTRO=ubuntu-26.04
    ```
 
    _Backs up existing tftpboot images (appends `~`), then installs the
@@ -151,7 +151,7 @@ Variables can be overridden when running make:
 4. **Copy kernel modules only (without rebuilding everything):**
 
    ```bash
-   make modules DISTRO=ubuntu-24.04
+   make modules DISTRO=ubuntu-26.04
    ```
 
    _Copies kernel modules and firmware for the running host kernel into the
